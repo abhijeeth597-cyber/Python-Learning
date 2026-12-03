@@ -73,9 +73,11 @@ print("Total Salary:", result)
 def validate_password(password):
     if len(password) < 8:
         return "Password must contain at least 8 characters."
-    elif password.isupper() or password.islower():
+    elif not any (char.isupper() for char in password) or not any(char.islower() for char in password):
         return "Password must contain both uppercase and lowercase letters."
-    elif password.isalnum():
+    elif not any(char.isdigit() for char in password):
+        return "Password must contain at least one digit."
+    elif not any(not char.isalnum() for char in password):
         return "Password must contain at least one special character."
     else:
         return "Password is valid."
