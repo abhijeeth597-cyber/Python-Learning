@@ -14,7 +14,6 @@ eg. def greet(name="Guest"):
 # Example 1 : Basic function with paramters and return value
 # calculate the area of a circle
 import math
-from turtle import filling
 def calculate_area(radius):
     return math.pi*radius**2
 print(calculate_area(5))

@@ -21,7 +21,7 @@ print("Even numbers from the list are:", result)
 #8. Write a function that determines whether a number is prime.
 def prime_number():
     num = int(input("Enter a number to check if it is prime: "))
-    if num < 1 :
+    if num <= 1 :
         return False
     for i in range(2,num):
         if num % i == 0:
