@@ -18,5 +18,9 @@ def calculate_area(radius):
     return math.pi*radius**2
 print(calculate_area(5))
 # Example 2 : basic functions with parameters and default values
-def calculate_total()
-   
+def calculate_total(price,discount):
+ tax_rate = 0.05
+ subtotal = price + (price * tax_rate)
+ total = subtotal - (subtotal * discount)
+ return total
+print(calculate_total(100,0.10))
