@@ -20,3 +20,17 @@ class BankAccount:
 
     def get_balance(self):
         return self.__balance
+
+#Using the BankAccount class
+account1 = BankAccount("Abhijeeth", 1000)
+print(account1.owner)
+account1.deposit(500)
+account1.withdraw(200)
+account1.deposit(-50)     #not allowed: amount must be positive
+account1.withdraw(5000)   #not allowed: more than the balance
+print(f"Final balance: {account1.get_balance()}")
+#__balance is private, so we cannot read it directly from outside the class. We have to use get_balance().
+try:
+    print(account1.__balance)
+except AttributeError:
+    print("Cannot access __balance directly. Use get_balance() instead.")
